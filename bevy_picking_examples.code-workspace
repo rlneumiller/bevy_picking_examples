@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+	],
+	"settings": {
+			"terminal.integrated.env.linux": {
+				"WINIT_UNIX_BACKEND": "wayland"
+			},
+			"editor.inlayHints.enabled": "offUnlessPressed",
+			"editor.semanticHighlighting.enabled": false,
+			"[rust]": {
+				"editor.semanticHighlighting.enabled": false
+			},
+			"explorer.compactFolders": false,
+			"scm.compactFolders": false
+
+	}
+}
